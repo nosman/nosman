@@ -31,4 +31,4 @@ Contact me:
 - [theorem-labs/oss-verify](https://github.com/theorem-labs/oss-verify) - OSS Verify: enrollment and build instructions for formally verifying open-source fuzz targets (1 month ago)
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. (3 months ago)
 - [AeneasVerif/aeneas](https://github.com/AeneasVerif/aeneas) - A verification toolchain for Rust programs (3 months ago)
-- [ocsigen/wax](https://github.com/ocsigen/wax) - Rust-like syntax for WebAssembly featuring a full toolchain for conversion, type-checking, and auto-formatting. (3 months ago)
+- [ocsigen/wax](https://github.com/ocsigen/wax) - Rust-like syntax for WebAssembly featuring a full toolchain for conversion, type-checking, and auto-formatting. (4 months ago)
