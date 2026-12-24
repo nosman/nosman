@@ -168,7 +168,7 @@
           data-testid="lang-progress"
           x="239.41000000000003"
           y="0"
-          width="13.78"
+          width="13.77"
           height="8"
           fill="#f1e05a"
         />
@@ -176,7 +176,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="243.19000000000003"
+          x="243.18000000000004"
           y="0"
           width="12.19"
           height="8"
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="245.38000000000002"
+          x="245.37000000000003"
           y="0"
           width="11.8"
           height="8"
@@ -196,7 +196,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="247.18000000000004"
+          x="247.17000000000004"
           y="0"
           width="11.629999999999999"
           height="8"
@@ -206,9 +206,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="248.81000000000003"
+          x="248.80000000000004"
           y="0"
-          width="11.2"
+          width="11.21"
           height="8"
           fill="#844FBA"
         />
@@ -233,7 +233,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#ef7a08" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        OCaml 2.10%
+        OCaml 2.09%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
