@@ -13,7 +13,7 @@ Contact me:
 
 #### 👷 What I'm working on
 
-- [nosman/gossamer](https://github.com/nosman/gossamer) - Track your thought process alongside your code (1 day ago)
+- [nosman/gossamer](https://github.com/nosman/gossamer) - Track your thought process alongside your code (2 days ago)
 - [nosman/shadowgraph-extension](https://github.com/nosman/shadowgraph-extension) - Chrome extension for Shadowgraph: what people say about a GitHub repo on Hacker News, Reddit and X, and the repos citing an arXiv paper (2 months ago)
 - [nosman/homebrew-gossamer](https://github.com/nosman/homebrew-gossamer) - To make gossamer installable via homebrew (9 months ago)
 
